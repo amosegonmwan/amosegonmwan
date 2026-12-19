@@ -3,8 +3,7 @@
 
 <!-- Stretched banner image with fixed width and adjusted height -->
 <p align="center">
-  <img width="1400" height="350" alt="banner" src="https://github.com/user-attachments/assets/f2605cf9-3efc-439b-a456-2cd416ccf935" />
-</p>
+ <img width="3168" height="792" alt="LinkedIn banner 1584×396@2x - Dec  7 (b)" src="https://github.com/user-attachments/assets/a1938829-4379-4a2e-a6ad-43f423eab9da" />
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=amosegonmwan&label=Profile%20views&color=0e75b6&style=flat" alt="amosegonmwan" /> </p>
 
