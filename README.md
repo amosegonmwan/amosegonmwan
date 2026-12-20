@@ -7,9 +7,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=amosegonmwan&label=Profile%20views&color=0e75b6&style=flat" alt="amosegonmwan" /> </p>
 
+- 🔭 I lead **Cloud, DevOps, Data & AI delivery and digital transformation**, from planning through go-live and handover.
 
+- 📈 Track record: **100% on-time delivery** across 6+ cloud projects, **67% faster releases** (monthly to weekly), and a **6-platform launch with zero critical issues.**
 
-- 🔭 I’m focused on **Technical Project Management, AI, Digital Transformation, Data Platforms, Cloud Solutions, and business-value delivery.**
+- ✅ I keep complex work on track with **one plan, one RAID log, clear owners and decisions**, using **Agile, Scrum and hybrid delivery**.
 
 - 🌱 I’m currently learning **AI Governance & Risk** to strengthen responsible AI adoption, compliance, and risk-aware technology delivery.
   
