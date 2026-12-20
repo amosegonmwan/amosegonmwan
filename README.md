@@ -21,7 +21,7 @@
 
 - 💬 Ask me about **delivery governance, cloud and DevOps delivery, AI adoption, and turning technical work into business value**.
 
-- 🎓 **PhD in Mathematics · PMP · PMI-ACP · PSM II · PSPO II · CBAP · CKA**
+- 🎓 **[PhD in Mathematics](https://badges.wes.org/Evidence?i=fa5e57b0-fbc8-42d2-b21e-34616276e537&type=ca) · PMP · PMI-ACP · PSM II · PSPO II · CBAP · CKA**
 
 - 🏅 Verified badges: [https://www.credly.com/users/egonmwan](https://www.credly.com/users/egonmwan)
 
@@ -32,27 +32,6 @@
 - 💼 LinkedIn: [https://www.linkedin.com/in/egonmwan](https://www.linkedin.com/in/egonmwan)
 
 
-- s
-
-- ✅ I keep complex work on track with **one plan, one RAID log, clear owners and decisions**, using **Agile, Scrum and hybrid delivery**.
-
-- 🌱 I’m currently learning **AI Governance & Risk** to strengthen responsible AI adoption, compliance, and risk-aware technology delivery.
-  
-- ✅ I support the planning and delivery of **AI initiatives, digital transformation projects**, and **business-value-driven solutions**. 
-
-- 👯 I’m open to collaborating on **AI, data, cloud, automation, digital transformation, and project delivery initiatives.** 
-
-- 👨‍💻 Some of my cloud-based projects are available at: [https://github.com/amosegonmwan](https://github.com/amosegonmwan)
-
-- 💬 Ask me about **Technical Project Management, AI projects, Digital Transformation, Data Platforms, Cloud Solutions, automation, and business value.**
-
-- 🎓 I hold a [PhD in Mathematics](https://badges.wes.org/Evidence?i=fa5e57b0-fbc8-42d2-b21e-34616276e537&type=ca)
-  
-- 🏅 Digital badge: [https://www.credly.com/users/egonmwan](https://www.credly.com/users/egonmwan)
-
-- ⚡ Fun fact: **I love swimming, cycling, and baking**
-  
-- 📫 How to reach me: amos.egonmwan@gmail.com
   
 <h3 align="left">Connect with me:</h3>
 <p align="left">
