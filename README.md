@@ -11,6 +11,29 @@
 
 - 📈 Track record: **100% on-time delivery** across 6+ cloud projects, **67% faster releases** (monthly to weekly), and a **6-platform launch with zero critical issues.**
 
+- 🤖 I help teams **find practical AI and automation opportunities** and turn them into approved, adopted improvements.
+
+- 🌱 I'm currently learning **AI Governance & Risk** to support responsible, risk-aware AI delivery.
+
+- 👨‍💻 Hands-on projects that keep me close to the engineering (**AWS EKS CI/CD, Kubernetes security, AI-assisted DevOps**): github.com/amosegonmwan
+
+- 👯 Open to **Technical Project Manager, Technical Program Manager and Delivery Manager** opportunities, and to collaborating on **cloud, data, AI and digital transformation** initiatives.
+
+- 💬 Ask me about **delivery governance, cloud and DevOps delivery, AI adoption, and turning technical work into business value**.
+
+- 🎓 **PhD in Mathematics · PMP · PMI-ACP · PSM II · PSPO II · CBAP · CKA**
+
+- 🏅 Verified badges: [https://www.credly.com/users/egonmwan](https://www.credly.com/users/egonmwan)
+
+- ⚡ Fun fact: **I love swimming, cycling, and baking**
+
+- 📫 How to reach me: [amos.egonmwan@gmail.com](mailto:amos.egonmwan@gmail.com)
+
+- 💼 LinkedIn: [https://www.linkedin.com/in/egonmwan](https://www.linkedin.com/in/egonmwan)
+
+
+- s
+
 - ✅ I keep complex work on track with **one plan, one RAID log, clear owners and decisions**, using **Agile, Scrum and hybrid delivery**.
 
 - 🌱 I’m currently learning **AI Governance & Risk** to strengthen responsible AI adoption, compliance, and risk-aware technology delivery.
