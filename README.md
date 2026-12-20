@@ -14,7 +14,13 @@
 
 - 🌱 I'm currently learning **AI Governance & Risk** to support responsible, risk-aware AI delivery.
 
-- 👨‍💻 Hands-on projects that keep me close to the engineering (**AWS EKS CI/CD, Kubernetes security, AI-assisted DevOps**): github.com/amosegonmwan
+- 👨‍💻 Dozens of hands-on cloud and DevOps projects that keep me close to the engineering: **Terraform on AWS and Azure, Kubernetes and Argo CD (GitOps), Docker, GitHub Actions and Jenkins CI/CD, Ansible and Packer, Prometheus and OpenTelemetry observability, Kubernetes security, and AI-assisted DevOps**. Featured:
+  - [project-aws-eks-cicd-actions](https://github.com/amosegonmwan/project-aws-eks-cicd-actions): end-to-end CI/CD to AWS EKS with Terraform, Trivy and SonarQube
+  - [kubernetes-security-best-practices](https://github.com/amosegonmwan/kubernetes-security-best-practices): cluster hardening, RBAC and network policies
+  - [aws-eks-argocd](https://github.com/amosegonmwan/aws-eks-argocd): GitOps deployments on EKS with Argo CD
+  - [azure-terraform-infrastructure](https://github.com/amosegonmwan/azure-terraform-infrastructure): Azure infrastructure as code
+  - [aws-org-sso-terraform-setup](https://github.com/amosegonmwan/aws-org-sso-terraform-setup): AWS Organizations and SSO with Terraform
+  - All repositories: [https://github.com/amosegonmwan](https://github.com/amosegonmwan)
 
 - 👯 Open to **Technical Project Manager, Technical Program Manager and Delivery Manager** opportunities, and to collaborating on **cloud, data, AI and digital transformation** initiatives.
 
